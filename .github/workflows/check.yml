@@ -26,6 +26,13 @@ permissions:
   contents: read
 
 jobs:
+  # The shared part of the gate (tor2dbear/shared): .shared/ untouched and kept out of what is
+  # served. No changelog here (AGENTS.md → Local deviations).
+  fleet:
+    uses: tor2dbear/shared/.github/workflows/fleet-checks.yml@v1
+    with:
+      changelog: false
+
   check:
     runs-on: ubuntu-latest
     steps:
@@ -44,7 +51,7 @@ jobs:
       - name: Tests
         run: node --test "tests/**/*.test.mjs"
 
-      # The board's three files are mirrored here from tor2dbear/roadmap and are not
+      # The board's files are mirrored here from tor2dbear/roadmap and are not
       # edited in this repo, but a broken mirror run would land broken files, and this
       # is the only place that would notice before a visitor does.
       - name: Syntax

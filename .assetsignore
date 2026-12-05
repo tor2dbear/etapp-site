@@ -27,6 +27,10 @@ tests
 # the bare `roadmap` line above already swallowed fixture/repos/**/roadmap/*.md by
 # accident, which is the right outcome reached by a pattern that means something else.
 demo/data/fixture
+# The shared tor2dbear rules (vendored, see AGENTS.md) and the agent notes: source, not site.
+.shared
+AGENTS.md
+CLAUDE.md
 .DS_Store
 node_modules
 package.json
