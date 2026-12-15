@@ -21,7 +21,7 @@ copy in `tor2dbear/roadmap`.
 ## The demo
 
 `/demo` is a live Etapp board on **fictional** data. `tor2dbear/roadmap`'s product sync
-(`sync-product.yml`) mirrors the board into this repo — `demo/index.html`, `demo/app.js`,
+(`sync-product.yml`) mirrors the board into this repo — `demo/index.html`, `demo/app.js`, `demo/format.js`,
 `demo/styles.css` and `demo/fonts/` — and regenerates `demo/data/roadmap.{json,js}` from the
 fixture in `demo/data/fixture/` with `demo/data/build.mjs` (commits "refresh demo board from
 tool"). None of those files is edited here: the next run overwrites them. Change the board in

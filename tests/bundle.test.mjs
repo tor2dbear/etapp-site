@@ -110,8 +110,8 @@ test("auditBundle accepts a root with or without a trailing slash", async () => 
   assert.deepEqual(without.looseOnDisk, withSlash.looseOnDisk);
 });
 
-test("the board's own three files are served, and the sources are not", async () => {
-  for (const f of ["index.html", "demo/index.html", "demo/app.js", "demo/styles.css"]) {
+test("the board's own files are served, and the sources are not", async () => {
+  for (const f of ["index.html", "demo/index.html", "demo/app.js", "demo/format.js", "demo/styles.css"]) {
     assert.ok(served(f), `${f} must ship`);
   }
   for (const f of ["package.json", "demo/data/build.mjs", "roadmap/README.md"]) {
