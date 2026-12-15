@@ -30,6 +30,10 @@ export const SERVED = {
   "index.html": /^index\.html$/,
   "demo/index.html": /^demo\/index\.html$/,
   "demo/app.js": /^demo\/app\.js$/,
+  // How a puck's frontmatter is spelled, shared by the board and the CLI. The board loads
+  // it as a classic script before app.js, so the demo needs it beside app.js — the mirror
+  // copies it from tor2dbear/roadmap along with the other board files.
+  "demo/format.js": /^demo\/format\.js$/,
   "demo/styles.css": /^demo\/styles\.css$/,
   "demo/data": /^demo\/data\/roadmap\.(json|js)$/,
   // LICENSE.md belongs in the bundle and is not an oversight: Geist is OFL-1.1, which
