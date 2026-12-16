@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:01:38.306Z",
+  "generatedAt": "2026-12-16T14:14:20.506Z",
   "config": {
     "title": "Etapp — demo",
     "description": "A live Etapp board running on fictional data.",
@@ -48,6 +48,8 @@
       "color": "#8a7bab",
       "url": "https://github.com/acme/aurora",
       "adapter": "pucks",
+      "path": "roadmap",
+      "branch": "main",
       "backend": "fs",
       "count": 6,
       "native": true,
@@ -60,6 +62,8 @@
       "color": "#5f80a3",
       "url": "https://github.com/acme/relay",
       "adapter": "pucks",
+      "path": "roadmap",
+      "branch": "main",
       "backend": "fs",
       "count": 7,
       "native": true,
@@ -72,6 +76,8 @@
       "color": "#7d9163",
       "url": "https://github.com/acme/ledger",
       "adapter": "pucks",
+      "path": "roadmap",
+      "branch": "main",
       "backend": "fs",
       "count": 5,
       "native": true,
