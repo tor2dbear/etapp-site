@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:18:23.371Z",
+  "generatedAt": "2026-12-21T10:09:49.507Z",
   "config": {
     "title": "Etapp — demo",
     "description": "A live Etapp board running on fictional data.",
@@ -98,9 +98,9 @@
       "tags": [
         "ui"
       ],
-      "updated": "2026-12-15",
-      "created": "2026-11-07",
-      "target": "2027-02-18",
+      "updated": "2026-12-20",
+      "created": "2026-11-12",
+      "target": "2027-02-23",
       "parent": null,
       "issue": null,
       "order": 0,
@@ -141,8 +141,8 @@
         "ui",
         "tokens"
       ],
-      "updated": "2026-12-09",
-      "created": "2026-11-09",
+      "updated": "2026-12-14",
+      "created": "2026-11-14",
       "target": null,
       "parent": "design-system-v2",
       "issue": null,
@@ -176,8 +176,8 @@
       "tags": [
         "ui"
       ],
-      "updated": "2026-12-14",
-      "created": "2026-11-17",
+      "updated": "2026-12-19",
+      "created": "2026-11-22",
       "target": null,
       "parent": "design-system-v2",
       "issue": null,
@@ -213,8 +213,8 @@
       "tags": [
         "motion"
       ],
-      "updated": "2026-12-12",
-      "created": "2026-11-20",
+      "updated": "2026-12-17",
+      "created": "2026-11-25",
       "target": null,
       "parent": "design-system-v2",
       "issue": null,
@@ -248,8 +248,8 @@
       "tags": [
         "layout"
       ],
-      "updated": "2026-11-05",
-      "created": "2026-10-16",
+      "updated": "2026-11-10",
+      "created": "2026-10-21",
       "target": null,
       "parent": null,
       "issue": 88,
@@ -287,8 +287,8 @@
       "tags": [
         "tooling"
       ],
-      "updated": "2026-12-13",
-      "created": "2026-12-13",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
       "target": null,
       "parent": null,
       "issue": null,
@@ -322,9 +322,9 @@
       "tags": [
         "search"
       ],
-      "updated": "2026-12-14",
-      "created": "2026-11-19",
-      "target": "2027-03-20",
+      "updated": "2026-12-19",
+      "created": "2026-11-24",
+      "target": "2027-03-25",
       "parent": null,
       "issue": null,
       "order": 60,
@@ -363,8 +363,8 @@
       "tags": [
         "backend"
       ],
-      "updated": "2026-12-15",
-      "created": "2026-11-21",
+      "updated": "2026-12-20",
+      "created": "2026-11-26",
       "target": null,
       "parent": "search",
       "issue": null,
@@ -400,8 +400,8 @@
       "tags": [
         "search"
       ],
-      "updated": "2026-12-13",
-      "created": "2026-11-23",
+      "updated": "2026-12-18",
+      "created": "2026-11-28",
       "target": null,
       "parent": "search",
       "issue": null,
@@ -439,8 +439,8 @@
       "tags": [
         "realtime"
       ],
-      "updated": "2026-12-16",
-      "created": "2026-11-19",
+      "updated": "2026-12-21",
+      "created": "2026-11-24",
       "target": null,
       "parent": null,
       "issue": 214,
@@ -478,8 +478,8 @@
       "tags": [
         "realtime"
       ],
-      "updated": "2026-11-16",
-      "created": "2026-10-28",
+      "updated": "2026-11-21",
+      "created": "2026-11-02",
       "target": null,
       "parent": null,
       "issue": null,
@@ -513,8 +513,8 @@
       "tags": [
         "audio"
       ],
-      "updated": "2026-11-22",
-      "created": "2026-11-22",
+      "updated": "2026-11-27",
+      "created": "2026-11-27",
       "target": null,
       "parent": null,
       "issue": null,
@@ -548,8 +548,8 @@
       "tags": [
         "security"
       ],
-      "updated": "2026-11-24",
-      "created": "2026-10-20",
+      "updated": "2026-11-29",
+      "created": "2026-10-25",
       "target": null,
       "parent": null,
       "issue": null,
@@ -583,8 +583,8 @@
       "tags": [
         "export"
       ],
-      "updated": "2026-10-19",
-      "created": "2026-10-08",
+      "updated": "2026-10-24",
+      "created": "2026-10-13",
       "target": null,
       "parent": null,
       "issue": null,
@@ -622,9 +622,9 @@
       "tags": [
         "core"
       ],
-      "updated": "2026-12-10",
-      "created": "2026-11-12",
-      "target": "2026-12-03",
+      "updated": "2026-12-15",
+      "created": "2026-11-17",
+      "target": "2026-12-08",
       "parent": null,
       "issue": null,
       "order": 140,
@@ -661,8 +661,8 @@
       "tags": [
         "core"
       ],
-      "updated": "2026-12-11",
-      "created": "2026-11-29",
+      "updated": "2026-12-16",
+      "created": "2026-12-04",
       "target": null,
       "parent": null,
       "issue": null,
@@ -706,8 +706,8 @@
       "tags": [
         "core"
       ],
-      "updated": "2026-11-02",
-      "created": "2026-09-28",
+      "updated": "2026-11-07",
+      "created": "2026-10-03",
       "target": null,
       "parent": null,
       "issue": null,
@@ -741,8 +741,8 @@
       "tags": [
         "planning"
       ],
-      "updated": "2026-12-08",
-      "created": "2026-12-08",
+      "updated": "2026-12-13",
+      "created": "2026-12-13",
       "target": null,
       "parent": null,
       "issue": null,
