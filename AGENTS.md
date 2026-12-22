@@ -15,8 +15,10 @@ file nobody thought about is published (it happened — `node_modules/` was live
 `scripts/check-bundle.mjs` turns it around: every file is either listed in its `SERVED` patterns
 or excluded, or the check fails. It runs in CI and before every deploy (`predeploy`,
 `preversions:upload`). A new file that should ship goes into `SERVED`; anything else goes into
-`.assetsignore`. Never weaken the guard to make a file pass. It is kept in sync by hand with the
-copy in `tor2dbear/roadmap`.
+`.assetsignore`. Never weaken the guard to make a file pass. The guard is two files:
+`scripts/check-bundle.mjs` holds `SERVED`, this repo's own list, and is edited here;
+`scripts/lib/bundle-guard.mjs` holds the rules and is mirrored from `tor2dbear/roadmap` like the
+demo — change the rules there, never here.
 
 ## The demo
 

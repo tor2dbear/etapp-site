@@ -119,3 +119,15 @@ test("the board's own files are served, and the sources are not", async () => {
   }
   await readFile(path.join(ROOT, ".assetsignore"), "utf8"); // exists, or the audit lies
 });
+
+test("the guard's rules come from the mirror, not from this repo", async () => {
+  // The rules used to be a hand-kept copy of tor2dbear/roadmap's and drifted twice. Now
+  // check-bundle.mjs holds SERVED and calls the mirrored scripts/lib/bundle-guard.mjs; a
+  // matcher or a walk written back into it would be a second copy again.
+  const map = await readFile(path.join(ROOT, "scripts/check-bundle.mjs"), "utf8");
+  const imports = [...map.matchAll(/^import .*? from "([^"]+)"/gm)].map((m) => m[1]);
+  assert.deepEqual(imports, ["./lib/bundle-guard.mjs"], "check-bundle.mjs imports only the rulebook");
+  assert.ok(!/function (matcher|walk|auditBundle)\b/.test(map), "and defines none of the rules itself");
+  const rules = await readFile(path.join(ROOT, "scripts/lib/bundle-guard.mjs"), "utf8");
+  assert.ok(!/^(export )?const SERVED\b/m.test(rules), "the rulebook holds no SERVED of its own");
+});
