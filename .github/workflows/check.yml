@@ -56,6 +56,6 @@ jobs:
       # is the only place that would notice before a visitor does.
       - name: Syntax
         run: |
-          for f in demo/app.js demo/data/build.mjs scripts/check-bundle.mjs; do
+          for f in demo/app.js demo/data/build.mjs scripts/check-bundle.mjs scripts/lib/bundle-guard.mjs; do
             node --check "$f"
           done

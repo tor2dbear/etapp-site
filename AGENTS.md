@@ -15,8 +15,10 @@ file nobody thought about is published (it happened — `node_modules/` was live
 `scripts/check-bundle.mjs` turns it around: every file is either listed in its `SERVED` patterns
 or excluded, or the check fails. It runs in CI and before every deploy (`predeploy`,
 `preversions:upload`). A new file that should ship goes into `SERVED`; anything else goes into
-`.assetsignore`. Never weaken the guard to make a file pass. It is kept in sync by hand with the
-copy in `tor2dbear/roadmap`.
+`.assetsignore`. Never weaken the guard to make a file pass. The guard is two files:
+`scripts/check-bundle.mjs` holds `SERVED`, this repo's own list, and is edited here;
+`scripts/lib/bundle-guard.mjs` holds the rules and is mirrored from `tor2dbear/roadmap` like the
+demo — change the rules there, never here.
 
 ## The demo
 
@@ -31,7 +33,9 @@ tool"). None of those files is edited here: the next run overwrites them. Change
 ## Security boundaries
 
 What is served is the boundary: a change to `.assetsignore`, to `SERVED` in
-`scripts/check-bundle.mjs`, to the guard itself or to `wrangler.jsonc` gets a security review.
+`scripts/check-bundle.mjs` or to `wrangler.jsonc` gets a security review here. The guard's
+*rules* (`scripts/lib/bundle-guard.mjs`) are not changed here: they are reviewed — security review
+included — in `tor2dbear/roadmap`, where they live, and arrive with the mirror.
 
 ## Tests
 
@@ -42,7 +46,8 @@ What is served is the boundary: a change to `.assetsignore`, to `SERVED` in
 - **No changelog or version** (`.shared/rules/versioning.md`): a marketing site with no
   releases; the fleet check runs without its changelog part.
 - **A bot pushes to `main`** (`.shared/rules/git-and-pr.md`): the demo mirror commits straight to
-  `main`, without a PR. What protects those pushes is the guard at deploy time (next point) and
+  `main`, without a PR — the board's files and the guard's rulebook. What protects those pushes is
+  the review they had in `tor2dbear/roadmap`, the guard at deploy time (next point) and
   `check.yml`, which also runs on push to `main` — after the fact.
 - **Workers Builds runs `npm run deploy` / `npm run versions:upload`** (`.shared/rules/cloudflare.md`
   says `npx wrangler …`): the npm scripts are how `predeploy` / `preversions:upload` reach the
